@@ -20,8 +20,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 async def simple_parallel_example():
     """Run simple parallel tasks."""
-    from claude_agent_swarm import SwarmOrchestrator
-    from claude_agent_swarm.patterns import SwarmPattern
+    from claude_a_team import SwarmOrchestrator
+    from claude_a_team.patterns import SwarmPattern
     
     print("=" * 60)
     print("Example 1: Simple Parallel Execution")

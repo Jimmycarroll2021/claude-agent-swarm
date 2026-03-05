@@ -6,8 +6,8 @@ import pytest
 from unittest.mock import Mock, AsyncMock, patch, MagicMock
 import os
 
-from claude_agent_swarm.task_decomposer import TaskDecomposer
-from claude_agent_swarm.models import ComplexityScore
+from claude_a_team.task_decomposer import TaskDecomposer
+from claude_a_team.models import ComplexityScore
 
 
 class TestComplexityScore:
@@ -74,7 +74,7 @@ class TestTaskDecomposer:
     async def test_decomposer_creation(self, mock_anthropic):
         """Test decomposer creation via factory method."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 assert decomposer is not None
@@ -92,7 +92,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = "What is 2 + 2?"
@@ -115,7 +115,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = """
@@ -142,7 +142,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = "What is the capital of France?"
@@ -173,7 +173,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = """
@@ -205,7 +205,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = "Simple task"
@@ -225,7 +225,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 subtasks = [
@@ -251,7 +251,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 task = "Analyze the economic impact of AI"
@@ -270,7 +270,7 @@ class TestTaskDecomposer:
     async def test_context_manager(self, mock_anthropic):
         """Test decomposer as context manager."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 async with await TaskDecomposer.create(api_key="test_key") as decomposer:
                     assert decomposer is not None
                     assert decomposer._initialized is True
@@ -287,7 +287,7 @@ class TestTaskDecomposer:
         ))
 
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 decomposer = await TaskDecomposer.create(api_key="test_key")
 
                 subtasks = [

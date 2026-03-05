@@ -7,14 +7,14 @@ from unittest.mock import Mock, AsyncMock, patch, MagicMock
 import asyncio
 import os
 
-from claude_agent_swarm.patterns import (
+from claude_a_team.patterns import (
     LeaderPattern, SwarmPattern, PipelinePattern, CouncilPattern,
     PatternConfig
 )
-from claude_agent_swarm.patterns.leader import LeaderConfig
-from claude_agent_swarm.patterns.swarm import SwarmPatternConfig
-from claude_agent_swarm.patterns.pipeline import PipelineConfig
-from claude_agent_swarm.patterns.council import CouncilConfig
+from claude_a_team.patterns.leader import LeaderConfig
+from claude_a_team.patterns.swarm import SwarmPatternConfig
+from claude_a_team.patterns.pipeline import PipelineConfig
+from claude_a_team.patterns.council import CouncilConfig
 
 
 @pytest.fixture

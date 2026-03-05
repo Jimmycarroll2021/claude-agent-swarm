@@ -36,22 +36,22 @@ jobs:
 
     - name: Lint with flake8
       run: |
-        flake8 claude_agent_swarm tests --count --select=E9,F63,F7,F82 --show-source --statistics
-        flake8 claude_agent_swarm tests --count --exit-zero --max-complexity=10 --max-line-length=100 --statistics
+        flake8 claude_a_team tests --count --select=E9,F63,F7,F82 --show-source --statistics
+        flake8 claude_a_team tests --count --exit-zero --max-complexity=10 --max-line-length=100 --statistics
 
     - name: Format check with black
       run: |
-        black --check --line-length 100 claude_agent_swarm tests
+        black --check --line-length 100 claude_a_team tests
       continue-on-error: true
 
     - name: Type check with mypy
       run: |
-        mypy claude_agent_swarm --ignore-missing-imports
+        mypy claude_a_team --ignore-missing-imports
       continue-on-error: true
 
     - name: Test with pytest
       run: |
-        pytest tests/ -v --cov=claude_agent_swarm --cov-report=xml --cov-report=term --timeout=60
+        pytest tests/ -v --cov=claude_a_team --cov-report=xml --cov-report=term --timeout=60
 
     - name: Upload coverage to Codecov
       uses: codecov/codecov-action@v3
@@ -129,8 +129,8 @@ jobs:
 
     - name: Build Docker image
       run: |
-        docker build -t claude-agent-swarm:test .
+        docker build -t claude-a-team:test .
 
     - name: Test Docker image
       run: |
-        docker run --rm claude-agent-swarm:test python -c "import claude_agent_swarm; print('OK')"
+        docker run --rm claude-a-team:test python -c "import claude_a_team; print('OK')"

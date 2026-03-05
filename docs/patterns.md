@@ -1,6 +1,6 @@
 # Orchestration Patterns Guide
 
-This guide explains when and how to use each orchestration pattern in the Claude Agent Swarm framework.
+This guide explains when and how to use each orchestration pattern in the Claude A-Team framework.
 
 ## Pattern Selection Guide
 
@@ -37,8 +37,8 @@ This guide explains when and how to use each orchestration pattern in the Claude
 ### Implementation
 
 ```python
-from claude_agent_swarm import SwarmOrchestrator
-from claude_agent_swarm.patterns import LeaderPattern
+from claude_a_team import SwarmOrchestrator
+from claude_a_team.patterns import LeaderPattern
 
 orchestrator = SwarmOrchestrator()
 leader = LeaderPattern(orchestrator)
@@ -116,7 +116,7 @@ workflows:
 ### Implementation
 
 ```python
-from claude_agent_swarm.patterns import SwarmPattern
+from claude_a_team.patterns import SwarmPattern
 
 swarm = SwarmPattern(orchestrator, max_agents=20)
 
@@ -198,7 +198,7 @@ workflows:
 ### Implementation
 
 ```python
-from claude_agent_swarm.patterns import PipelinePattern
+from claude_a_team.patterns import PipelinePattern
 
 pipeline = PipelinePattern(orchestrator)
 
@@ -294,7 +294,7 @@ workflows:
 ### Implementation
 
 ```python
-from claude_agent_swarm.patterns import CouncilPattern
+from claude_a_team.patterns import CouncilPattern
 
 council = CouncilPattern(orchestrator)
 

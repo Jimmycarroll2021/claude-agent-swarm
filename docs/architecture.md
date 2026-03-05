@@ -1,8 +1,8 @@
-# Claude Agent Swarm Architecture
+# Claude A-Team Architecture
 
 ## Overview
 
-The Claude Agent Swarm framework implements a sophisticated multi-agent orchestration system built on Python's asyncio for true parallel execution. It provides dynamic agent spawning, intelligent task decomposition, and multiple orchestration patterns optimized for Claude's capabilities.
+The Claude A-Team framework implements a sophisticated multi-agent orchestration system built on Python's asyncio for true parallel execution. It provides dynamic agent spawning, intelligent task decomposition, and multiple orchestration patterns optimized for Claude's capabilities.
 
 ## System Architecture
 
@@ -292,7 +292,7 @@ result = await connector.call_tool("web_search", {"query": "AI news"})
 ### Custom Tool Registration
 
 ```python
-from claude_agent_swarm.tools import BaseTool, ToolSchema
+from claude_a_team.tools import BaseTool, ToolSchema
 
 class MyTool(BaseTool):
     async def execute(self, **kwargs):

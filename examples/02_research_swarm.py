@@ -18,8 +18,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 async def research_swarm_example():
     """Run a research swarm."""
-    from claude_agent_swarm import SwarmOrchestrator
-    from claude_agent_swarm.patterns import SwarmPattern, LeaderPattern
+    from claude_a_team import SwarmOrchestrator
+    from claude_a_team.patterns import SwarmPattern, LeaderPattern
     
     print("=" * 70)
     print("Example 2: Multi-Source Research Swarm")

@@ -1,5 +1,5 @@
 """
-Setup script for claude-agent-swarm package.
+Setup script for claude-a-team package.
 
 This is a fallback for older pip versions.
 Preferred method: pip install -e . or pip install .
@@ -8,10 +8,10 @@ Preferred method: pip install -e . or pip install .
 from setuptools import setup, find_packages
 
 setup(
-    name="claude-agent-swarm",
+    name="claude-a-team",
     version="1.0.0",
-    description="A production-ready agent swarm framework for Claude Code",
-    author="Claude Agent Swarm Team",
+    description="The execution infrastructure that turns AI strategy into business results. Elite builders and agentic systems. Strategy to deployment — in days to weeks.",
+    author="Claude A-Team",
     python_requires=">=3.10",
     packages=find_packages(exclude=["tests", "tests.*"]),
     install_requires=[
@@ -49,7 +49,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "claude-swarm=claude_agent_swarm.cli:main",
+            "claude-ateam=claude_a_team.cli:main",
         ],
     },
     classifiers=[

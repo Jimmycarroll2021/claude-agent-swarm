@@ -4,7 +4,7 @@ services:
   # Main swarm service
   swarm:
     build: .
-    container_name: claude-agent-swarm
+    container_name: claude-a-team
     volumes:
       - ./data:/app/data
       - ./configs:/app/configs

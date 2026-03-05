@@ -7,8 +7,8 @@ import asyncio
 import tempfile
 import os
 
-from claude_agent_swarm.state_manager import StateManager
-from claude_agent_swarm.message_queue import MessageQueue, MessageType
+from claude_a_team.state_manager import StateManager
+from claude_a_team.message_queue import MessageQueue, MessageType
 
 
 class TestStateManager:

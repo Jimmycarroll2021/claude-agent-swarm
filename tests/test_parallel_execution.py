@@ -8,8 +8,8 @@ from unittest.mock import Mock, AsyncMock, patch, MagicMock
 import time
 import os
 
-from claude_agent_swarm.swarm_manager import SwarmManager
-from claude_agent_swarm.models import SwarmConfig, AgentConfig
+from claude_a_team.swarm_manager import SwarmManager
+from claude_a_team.models import SwarmConfig, AgentConfig
 
 
 @pytest.fixture
@@ -49,7 +49,7 @@ class TestParallelExecution:
     async def test_swarm_manager_creation(self, mock_anthropic, swarm_config):
         """Test swarm manager creation."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_1",
                     config=swarm_config,
@@ -66,7 +66,7 @@ class TestParallelExecution:
     async def test_spawn_agents(self, mock_anthropic, swarm_config):
         """Test spawning agents."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_2",
                     config=swarm_config,
@@ -84,7 +84,7 @@ class TestParallelExecution:
     async def test_parallel_execution(self, mock_anthropic, swarm_config):
         """Test parallel task execution."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_3",
                     config=swarm_config,
@@ -110,7 +110,7 @@ class TestParallelExecution:
     async def test_semaphore_limiting(self, mock_anthropic, swarm_config):
         """Test that semaphore properly limits concurrency."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_4",
                     config=swarm_config,
@@ -148,7 +148,7 @@ class TestParallelExecution:
     async def test_parallel_speedup(self, mock_anthropic, swarm_config):
         """Test that parallel execution provides speedup."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_5",
                     config=swarm_config,
@@ -185,7 +185,7 @@ class TestParallelExecution:
     async def test_partial_failure_handling(self, mock_anthropic, swarm_config):
         """Test handling of partial failures in parallel execution."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_6",
                     config=swarm_config,
@@ -223,7 +223,7 @@ class TestParallelExecution:
     async def test_timeout_handling(self, mock_anthropic, swarm_config):
         """Test timeout in parallel execution."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_7",
                     config=swarm_config,
@@ -259,7 +259,7 @@ class TestScaling:
     async def test_scale_up(self, mock_anthropic, swarm_config):
         """Test scaling up the swarm."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_8",
                     config=swarm_config,
@@ -280,7 +280,7 @@ class TestScaling:
     async def test_scale_down(self, mock_anthropic, swarm_config):
         """Test scaling down the swarm."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_9",
                     config=swarm_config,
@@ -303,7 +303,7 @@ class TestScaling:
     async def test_agent_metrics(self, mock_anthropic, swarm_config):
         """Test getting agent metrics."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_10",
                     config=swarm_config,
@@ -328,7 +328,7 @@ class TestLoadBalancing:
     async def test_task_distribution(self, mock_anthropic, swarm_config):
         """Test that tasks are distributed across agents."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_11",
                     config=swarm_config,
@@ -362,7 +362,7 @@ class TestLoadBalancing:
     async def test_reuse_existing_agents(self, mock_anthropic, swarm_config):
         """Test agent reuse from pool."""
         with patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test_key"}):
-            with patch('claude_agent_swarm.agent.AsyncAnthropic', return_value=mock_anthropic):
+            with patch('claude_a_team.agent.AsyncAnthropic', return_value=mock_anthropic):
                 manager = await SwarmManager.create(
                     swarm_id="test_swarm_12",
                     config=swarm_config,

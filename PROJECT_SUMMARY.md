@@ -1,8 +1,8 @@
-# Claude Agent Swarm - Project Summary
+# Claude A-Team - Project Summary
 
 ## Overview
 
-A production-ready agent swarm framework for Claude Code, implementing dynamic agent spawning, parallel execution, and multiple orchestration patterns.
+The execution infrastructure that turns AI strategy into business results. Elite builders and agentic systems. Strategy to deployment — in days to weeks.
 
 ## Project Statistics
 
@@ -15,7 +15,7 @@ A production-ready agent swarm framework for Claude Code, implementing dynamic a
 ## Repository Structure
 
 ```
-claude-agent-swarm/
+claude-a-team/
 ├── README.md                      # Main documentation
 ├── LICENSE                        # MIT License
 ├── PROJECT_SUMMARY.md             # This file
@@ -232,7 +232,7 @@ claude-agent-swarm/
 
 ```python
 import asyncio
-from claude_agent_swarm import SwarmOrchestrator
+from claude_a_team import SwarmOrchestrator
 
 async def main():
     # Create orchestrator

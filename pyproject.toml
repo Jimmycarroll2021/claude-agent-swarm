@@ -3,13 +3,13 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "claude-agent-swarm"
+name = "claude-a-team"
 version = "1.0.0"
-description = "A production-ready agent swarm framework for Claude Code"
+description = "The execution infrastructure that turns AI strategy into business results. Elite builders and agentic systems. Strategy to deployment — in days to weeks."
 readme = "README.md"
 license = {file = "LICENSE"}
 authors = [
-    {name = "Claude Agent Swarm Team"}
+    {name = "Claude A-Team"}
 ]
 keywords = ["claude", "agent", "swarm", "mcp", "ai", "llm", "orchestration"]
 classifiers = [
@@ -60,20 +60,20 @@ web = [
     "uvicorn>=0.24.0",
 ]
 all = [
-    "claude-agent-swarm[dev,redis,web]"
+    "claude-a-team[dev,redis,web]"
 ]
 
 [project.scripts]
-claude-swarm = "claude_agent_swarm.cli:main"
+claude-ateam = "claude_a_team.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Jimmycarroll2021/claude-agent-swarm"
-Documentation = "https://github.com/Jimmycarroll2021/claude-agent-swarm#readme"
-Repository = "https://github.com/Jimmycarroll2021/claude-agent-swarm"
-Issues = "https://github.com/Jimmycarroll2021/claude-agent-swarm/issues"
+Homepage = "https://github.com/Jimmycarroll2021/claude-a-team"
+Documentation = "https://github.com/Jimmycarroll2021/claude-a-team#readme"
+Repository = "https://github.com/Jimmycarroll2021/claude-a-team"
+Issues = "https://github.com/Jimmycarroll2021/claude-a-team/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["claude_agent_swarm"]
+packages = ["claude_a_team"]
 
 [tool.black]
 line-length = 100
@@ -132,7 +132,7 @@ markers = [
 ]
 
 [tool.coverage.run]
-source = ["claude_agent_swarm"]
+source = ["claude_a_team"]
 branch = true
 omit = [
     "*/tests/*",

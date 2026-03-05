@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Claude Agent Swarm framework uses YAML-based configuration files for defining swarms, agents, and workflows.
+The Claude A-Team framework uses YAML-based configuration files for defining swarms, agents, and workflows.
 
 ## Configuration Structure
 
@@ -274,7 +274,7 @@ Syntax:
 ### From File
 
 ```python
-from claude_agent_swarm import ConfigLoader
+from claude_a_team import ConfigLoader
 
 config = ConfigLoader.load("configs/my_swarm.yml")
 ```

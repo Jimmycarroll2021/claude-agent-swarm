@@ -18,8 +18,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 async def data_extraction_example():
     """Run data extraction from multiple sources."""
-    from claude_agent_swarm import SwarmOrchestrator
-    from claude_agent_swarm.patterns import SwarmPattern, CouncilPattern
+    from claude_a_team import SwarmOrchestrator
+    from claude_a_team.patterns import SwarmPattern, CouncilPattern
     
     print("=" * 70)
     print("Example 4: Data Extraction from Multiple Sources")

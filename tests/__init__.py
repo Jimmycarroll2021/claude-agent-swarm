@@ -1,1 +1,1 @@
-"""Test suite for Claude Agent Swarm."""
+"""Test suite for Claude A-Team."""

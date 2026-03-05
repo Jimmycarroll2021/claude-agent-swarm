@@ -18,8 +18,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 async def code_pipeline_example():
     """Run a code generation pipeline."""
-    from claude_agent_swarm import SwarmOrchestrator
-    from claude_agent_swarm.patterns import PipelinePattern
+    from claude_a_team import SwarmOrchestrator
+    from claude_a_team.patterns import PipelinePattern
     
     print("=" * 70)
     print("Example 3: Code Generation Pipeline")
@@ -96,7 +96,7 @@ Create a Python class `TaskQueue` that:
         for impl in implementations
     ]
     
-    from claude_agent_swarm.patterns import SwarmPattern
+    from claude_a_team.patterns import SwarmPattern
     swarm = SwarmPattern(orchestrator, max_agents=3)
     
     review_results = await swarm.execute_parallel(

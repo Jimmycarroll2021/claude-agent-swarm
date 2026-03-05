@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Performance benchmarking script for Claude Agent Swarm.
+Performance benchmarking script for Claude A-Team.
 
 Compares single-agent vs multi-agent performance on various tasks.
 """
@@ -35,7 +35,7 @@ class SwarmBenchmark:
     
     async def run_single_agent(self, tasks: List[str]) -> Dict[str, Any]:
         """Run tasks sequentially with a single agent."""
-        from claude_agent_swarm import SwarmOrchestrator
+        from claude_a_team import SwarmOrchestrator
         
         orchestrator = SwarmOrchestrator(api_key=self.api_key)
         
@@ -58,8 +58,8 @@ class SwarmBenchmark:
     
     async def run_swarm(self, tasks: List[str], agent_count: int) -> Dict[str, Any]:
         """Run tasks in parallel with a swarm."""
-        from claude_agent_swarm import SwarmOrchestrator
-        from claude_agent_swarm.patterns import SwarmPattern
+        from claude_a_team import SwarmOrchestrator
+        from claude_a_team.patterns import SwarmPattern
         
         orchestrator = SwarmOrchestrator(api_key=self.api_key)
         swarm = SwarmPattern(orchestrator, max_agents=agent_count)
@@ -154,7 +154,7 @@ class SwarmBenchmark:
     async def run_all(self) -> List[BenchmarkResult]:
         """Run all benchmarks."""
         print("=" * 60)
-        print("Claude Agent Swarm Performance Benchmarks")
+        print("Claude A-Team Performance Benchmarks")
         print("=" * 60)
         
         await self.benchmark_simple_tasks(task_count=10)
@@ -187,7 +187,7 @@ class SwarmBenchmark:
 
 async def main():
     """Main entry point."""
-    parser = argparse.ArgumentParser(description="Benchmark Claude Agent Swarm")
+    parser = argparse.ArgumentParser(description="Benchmark Claude A-Team")
     parser.add_argument("--api-key", help="Anthropic API key")
     parser.add_argument("--output", default="benchmark_results.json", help="Output file")
     args = parser.parse_args()

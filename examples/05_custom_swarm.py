@@ -18,8 +18,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 async def custom_swarm_example():
     """Run a custom hybrid orchestration."""
-    from claude_agent_swarm import SwarmOrchestrator
-    from claude_agent_swarm.patterns import SwarmPattern, PipelinePattern, CouncilPattern
+    from claude_a_team import SwarmOrchestrator
+    from claude_a_team.patterns import SwarmPattern, PipelinePattern, CouncilPattern
     
     print("=" * 70)
     print("Example 5: Custom Hybrid Orchestration")

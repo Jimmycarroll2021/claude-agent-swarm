@@ -7,8 +7,8 @@ from unittest.mock import Mock, AsyncMock, patch, MagicMock
 import asyncio
 import os
 
-from claude_agent_swarm import SwarmOrchestrator
-from claude_agent_swarm.exceptions import ConfigurationError
+from claude_a_team import SwarmOrchestrator
+from claude_a_team.exceptions import ConfigurationError
 
 
 @pytest.fixture

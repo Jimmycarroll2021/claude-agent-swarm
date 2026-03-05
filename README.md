@@ -1,11 +1,11 @@
-# Claude Agent Swarm
+# Claude A-Team
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Tests: pytest](https://img.shields.io/badge/tests-pytest-green.svg)](https://docs.pytest.org/)
 
-A production-ready agent swarm framework for Claude Code, inspired by Kimi K2.5's agent swarm paradigm but optimized for Claude's capabilities and the MCP (Model Context Protocol) ecosystem.
+The execution infrastructure that turns AI strategy into business results. Elite builders and agentic systems. Strategy to deployment — in days to weeks.
 
 ## Features
 
@@ -24,8 +24,8 @@ A production-ready agent swarm framework for Claude Code, inspired by Kimi K2.5'
 
 ```bash
 # Clone the repository
-git clone https://github.com/Jimmycarroll2021/claude-agent-swarm.git
-cd claude-agent-swarm
+git clone https://github.com/Jimmycarroll2021/claude-a-team.git
+cd claude-a-team
 
 # Install with pip
 pip install -e .
@@ -53,7 +53,7 @@ ANTHROPIC_API_KEY=your_api_key_here
 
 ```python
 import asyncio
-from claude_agent_swarm import SwarmOrchestrator
+from claude_a_team import SwarmOrchestrator
 
 async def main():
     # Create orchestrator
@@ -78,7 +78,7 @@ if __name__ == "__main__":
 A main orchestrator delegates to specialized sub-agents:
 
 ```python
-from claude_agent_swarm.patterns import LeaderPattern
+from claude_a_team.patterns import LeaderPattern
 
 leader = LeaderPattern(orchestrator)
 
@@ -95,7 +95,7 @@ result = await leader.delegate("Research quantum computing advances", specialist
 Parallel processing of independent tasks:
 
 ```python
-from claude_agent_swarm.patterns import SwarmPattern
+from claude_a_team.patterns import SwarmPattern
 
 swarm = SwarmPattern(orchestrator, max_agents=10)
 
@@ -113,7 +113,7 @@ results = await swarm.execute_parallel(tasks)
 Sequential multi-stage workflows:
 
 ```python
-from claude_agent_swarm.patterns import PipelinePattern
+from claude_a_team.patterns import PipelinePattern
 
 pipeline = PipelinePattern(orchestrator)
 
@@ -129,7 +129,7 @@ result = await pipeline.execute_pipeline("Quantum computing overview")
 Multiple perspectives analyzed and synthesized:
 
 ```python
-from claude_agent_swarm.patterns import CouncilPattern
+from claude_a_team.patterns import CouncilPattern
 
 council = CouncilPattern(orchestrator)
 
@@ -178,7 +178,7 @@ swarm:
 Load and use:
 
 ```python
-from claude_agent_swarm import ConfigLoader
+from claude_a_team import ConfigLoader
 
 config = ConfigLoader.load("configs/my_swarm.yml")
 orchestrator = SwarmOrchestrator(config=config)
@@ -188,16 +188,16 @@ orchestrator = SwarmOrchestrator(config=config)
 
 ```bash
 # Initialize a new swarm project
-claude-swarm init my_project
+claude-ateam init my_project
 
 # Run a swarm from configuration
-claude-swarm run --config configs/research_swarm.yml
+claude-ateam run --config configs/research_swarm.yml
 
 # Monitor running swarms
-claude-swarm monitor
+claude-ateam monitor
 
 # Export results
-claude-swarm export --format json --output results.json
+claude-ateam export --format json --output results.json
 ```
 
 ## Examples
@@ -299,9 +299,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- 📖 [Documentation](https://github.com/Jimmycarroll2021/claude-agent-swarm#readme)
-- 🐛 [Issue Tracker](https://github.com/Jimmycarroll2021/claude-agent-swarm/issues)
-- 💬 [Discussions](https://github.com/Jimmycarroll2021/claude-agent-swarm/discussions)
+- 📖 [Documentation](https://github.com/Jimmycarroll2021/claude-a-team#readme)
+- 🐛 [Issue Tracker](https://github.com/Jimmycarroll2021/claude-a-team/issues)
+- 💬 [Discussions](https://github.com/Jimmycarroll2021/claude-a-team/discussions)
 
 ---
 
